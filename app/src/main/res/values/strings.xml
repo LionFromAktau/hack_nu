@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name" translatable="false">HackNU</string>
+
+    <string name="sales">Продажи</string>
+    <string name="statistics">Статистика</string>
+    <string name="finance">Финансы</string>
+    <string name="receipts">Чеки</string>
+    <string name="storage">Склады</string>
+
+    <string name="login">Вход</string>
+    <string name="username">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="person_name">Имя</string>
+    <string name="phone_number">Номер телефона</string>
+
+    <string name="login_failed_title">Ошибка входа</string>
+    <string name="login_failed_message">Логин или пароль введены неправильно. Попробуйте снова.</string>
+    <string name="ok">ОК</string>
+
+    <string name="no_internet">Нет интернет соединения</string>
+    <string name="server_maintenance">На сервере ведутся технические работы, попробуйте позже</string>
+
+    <string name="revenue">Выручка</string>
+    <string name="profit">Прибыль</string>
+    <string name="checks">Чеков</string>
+    <string name="average_check">Средний чек</string>
+    <string name="day">День</string>
+    <string name="week">Неделя</string>
+    <string name="month">Месяц</string>
+    <string name="card">Карточка</string>
+    <string name="cash">Наличными</string>
+
+    <string name="clear">Очистить</string>
+    <string name="balance">Баланс</string>
+    <string name="filters">Фильтры</string>
+    <string name="establishments">Заведения</string>
+    <string name="period">Период</string>
+    <string name="apply">Применить</string>
+    <string name="confirm_clear_filters">Вы действительно хотите очистить фильтры?</string>
+    <string name="yes">Да</string>
+    <string name="cancel">Отмена</string>
+    <string name="search_by_establishment">Поиск по заведению</string>
+
+    <string name="check_number">Номер чека</string>
+    <string name="cashier">Кассир</string>
+    <string name="open">Открыт</string>
+    <string name="closed">Закрыт</string>
+
+    <string name="name">Название</string>
+    <string name="type">Тип</string>
+
+    <string name="product">Товар</string>
+    <string name="quantity">Количество</string>
+    <string name="gross_revenue">Валовый оборот</string>
+
+    <string name="date">Дата</string>
+    <string name="category">Категория</string>
+    <string name="amount">Сумма</string>
+    <string name="account">Счет</string>
+    <string name="accounts">Счетa</string>
+    <string name="all_account">Все счета</string>
+    <string name="choose_account">Выберите счет</string>
+    <string name="retry">Повторить</string>
+    <string name="establishment_search">Поиск по заведению</string>
+    <string name="product_search">Поиск по товару</string>
+    <string name="back">Назад</string>
+    <string name="load_error">Ошибка загрузки</string>
+    <string name="sale">Скидка</string>
+    <string name="per_days_in_week">По дням недели</string>
+
+    <string name="shifts_cash" translatable="false">Cash</string>
+    <string name="shifts_cashless" translatable="false">Cashless</string>
+    <string name="with_card">Картой</string>
+    <string name="with_cash">Наличными</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="state_given">Выдан</string>
+    <string name="state_returned">Возвращен</string>
+    <string name="difference">Разница</string>
+    <string name="state_preparing">Готовится</string>
+    <string name="state_ready">Готов</string>
+    <string name="type_income">Доход</string>
+    <string name="type_outcome">Расход</string>
+    <string name="type_collection">Инкассация</string>
+    <string name="type_close">Закрытие смены</string>
+    <string name="shift_is_open">Смена открыта </string>
+    <string name="shift_is_closed">Смена закрыта </string>
+    <string name="type_open">Открытие смены</string>
+    <string name="shift_start_at">Начало смены</string>
+    <string name="choose_date">Выбрать</string>
+    <string name="filter_this_week">За текущую неделю</string>
+    <string name="filter_last_week">За прошлую неделю</string>
+    <string name="filter_this_month">За текущий месяц</string>
+    <string name="filter_last_month">За прошлый месяц</string>
+    <string name="filter_default_range">По умолчанию</string>
+    <string name="filter_custom">Выбрать даты</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="in_cassa">В кассе</string>
+    <string name="order_id">Товар</string>
+    <string name="receipt_number">Номер чека</string>
+    <string name="opened_at">Открыт</string>
+    <string name="closed_at">Закрыт</string>
+    <string name="payment_method">Cпособ оплаты</string>
+    <string name="receipt_sum">Сумма чека</string>
+    <string name="net_cost">Cебестоимость</string>
+    <string name="receipt_discount">Скидка в чеке</string>
+    <string name="order_status">Статус</string>
+    <string name="sales_by_day">day</string>
+    <string name="sales_by_week">week</string>
+    <string name="sales_by_month">month</string>
+    <string name="display_day">День</string>
+    <string name="display_week">Неделя</string>
+    <string name="display_month">Месяц</string>
+    <string name="empty_data">Нет данных для отображения</string>
+    <string name="choose_establishment">Выберите заведение</string>
+    <string name="establishment">Заведение</string>
+    <string name="all_establishments">Все заведения</string>
+    <string name="empty_sales_data">В этом заведении нет продаж</string>
+    <string name="empty_statistics_data">В этом заведении нет товаров</string>
+    <string name="empty_finance_data">В этом промежутке времени нет транзакции</string>
+    <string name="profile_title">Профиль</string>
+    <string name="personal_data">Личные данные</string>
+    <string name="logout">Выйти из приложения</string>
+    <string name="finance_tab_transactions">Транзакции</string>
+    <string name="finance_tab_shifts">Кассовые смены</string>
+    <string name="finance_tab_accounts">Счета</string>
+
+    <string name="delete_account">УДАЛИТЬ АККАУНТ</string>
+    <string name="cashiers">Кассиры</string>
+    <string name="choose_cashier">Выберите кассира</string>
+    <string name="choose_receipt">Выберите чек</string>
+    <string name="fiscalized_title">Фискализированный</string>
+    <string name="not_fiscalized_title">Нефискализированный</string>
+    <string name="all_title">Все</string>
+    <string name="error">Ошибка</string>
+    <string name="choose_establishment_description">Нет остатков. Попробуйте выбрать склад</string>
+    <string name="storage_title">Склады</string>
+    <string name="storage_initial_price">Себестоимость</string>
+    <string name="storage_remains">Остатки</string>
+    <string name="measurement">Ед. измерения</string>
+    <string name="warehouses">Склады</string>
+    <string name="choose_warehouse">Выберите склады</string>
+    <string name="empty_warehouses_data">В этом заведении нет складов</string>
+    <string name="empty_cashier_filter_data">В этом заведении нет кассиров</string>
+    <string name="products">Продукты</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="householdgoods">Товары</string>
+    <string name="choose_category">Выберите категорию</string>
+    <string name="choose_type">Выберите тип</string>
+</resources>

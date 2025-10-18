@@ -1,0 +1,14 @@
+CREATE TABLE Users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    age INTEGER NOT NULL
+);
+
+selectAllUsers:
+SELECT * FROM Users;
+
+insertUser:
+INSERT INTO Users(name, age) VALUES (?, ?);
+
+deleteUser:
+DELETE FROM Users WHERE id = ?;

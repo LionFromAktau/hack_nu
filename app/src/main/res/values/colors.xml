@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main">#FF4EB9C9</color>
+    <color name="toolbar_background">#FF1E1B39</color>
+    <color name="graphic_text_color">#FF615E83</color>
+</resources>
